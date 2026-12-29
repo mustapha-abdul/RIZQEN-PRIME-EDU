@@ -3,7 +3,7 @@ services:
     name: rizqen-prime-edu
     runtime: python
     buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
-    startCommand: gunicorn config.wsgi:application
+    startCommand: python manage.py migrate && python manage.py bootstrap_admin && gunicorn config.wsgi:application
     healthCheckPath: /health/
     envVars:
       - key: DEBUG
@@ -14,5 +14,9 @@ services:
         value: .onrender.com
       - key: DATABASE_URL
         sync: false
-# Create a managed PostgreSQL database in Render and set DATABASE_URL to its
-# Internal Database URL. Do not use SQLite for a production deployment.
+      - key: RIZQEN_ADMIN_USERNAME
+        sync: false
+      - key: RIZQEN_ADMIN_PASSWORD
+        sync: false
+# Configure DATABASE_URL with the managed PostgreSQL Internal Database URL.
+# Set the two RIZQEN_ADMIN_* values as secret environment variables in Render.
