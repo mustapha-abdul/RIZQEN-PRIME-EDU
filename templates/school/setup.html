@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Set up your school · RIZQEN PRIME EDU{% endblock %}
+{% block content %}
+<div class="login-wrap"><div class="login-card">
+<div class="brand large"><span class="brand-mark">R</span><span><b>RIZQEN</b><small>PRIME EDU</small></span></div>
+<p class="eyebrow">FIRST-TIME SETUP</p><h1>Create your school workspace.</h1>
+<p class="muted">Set up the school you will manage in PRIME EDU. You can configure classes, staff and students next.</p>
+{% if messages %}{% for message in messages %}<div class="alert">{{ message }}</div>{% endfor %}{% endif %}
+<form method="post" class="login-form">{% csrf_token %}
+<label for="name">School name</label><input id="name" name="name" maxlength="180" required placeholder="e.g. Bright Future Academy">
+<label for="school_type">School type</label><select id="school_type" name="school_type"><option value="private">Private school</option><option value="public">Public / Government school</option></select>
+<label for="state">State</label><input id="state" name="state" placeholder="e.g. Kano">
+<button class="primary-btn" type="submit">Create school workspace <span>→</span></button>
+</form>
+<p class="tiny muted">Your administrator account is protected. School data is kept within this school's workspace.</p>
+</div></div>
+{% endblock %}
