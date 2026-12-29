@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+<title id="t">RIZQEN PRIME EDU app icon</title><desc id="d">Gold R monogram with a subtle open-book base on a deep charcoal rounded square.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4D99A"/><stop offset=".55" stop-color="#C99A43"/><stop offset="1" stop-color="#8A6126"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="#12110F"/>
+<rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#6F552D" stroke-width="3"/>
+<path d="M112 88h154c86 0 137 48 137 126 0 59-32 99-88 116 26 15 45 39 65 71l27 42H304l-38-60c-20-31-37-43-70-43h-9v103h-75V88zm75 70v112h73c43 0 66-19 66-56 0-37-23-56-66-56h-73z" fill="url(#g)" fill-rule="evenodd"/>
+<path d="M93 420c52-28 105-29 163-1 58-28 111-27 163 1-59-8-111 0-163 27-52-27-104-35-163-27z" fill="#F2EBDD"/>
+<path d="M256 419v28" stroke="#B98A3B" stroke-width="5" stroke-linecap="round"/>
+</svg>
