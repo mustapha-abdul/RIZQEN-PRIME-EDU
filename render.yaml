@@ -13,11 +13,6 @@ services:
       - key: ALLOWED_HOSTS
         value: .onrender.com
       - key: DATABASE_URL
-        fromDatabase:
-          name: rizqen-prime-edu-db
-          property: connectionString
-  - type: pserv
-    name: rizqen-prime-edu-db
-    runtime: docker
-    plan: starter
-    # Replace with a managed PostgreSQL database plan before production deployment.
+        sync: false
+# Create a managed PostgreSQL database in Render and set DATABASE_URL to its
+# Internal Database URL. Do not use SQLite for a production deployment.
